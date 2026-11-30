@@ -2,5 +2,13 @@
   Separate partial for Google Webfont include, so we can override with
   different fonts as applicable.
 {% endcomment %}
-
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Abril+Fatface" />
+<!-- Loading local font: Abril Fatface -->
+<style>
+  @font-face {
+    font-family: 'Abril Fatface';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('{{ site.baseurl }}/assets/fonts/abril-fatface-v25-latin-regular.woff2') format('woff2');
+  }
+</style>
